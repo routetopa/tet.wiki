@@ -19,7 +19,7 @@ TET is platform independent and can be deployed in a verity of environments. The
 * In tet/settings.py make sure that CKAN_URL and SPOD_URL points to appropriate CKAN and SPOD instances
 * Run the server: ``python manage.py runserver`` 
 
-## Deployment Issues 
+## Installation Issues 
 Migration, software versions and metadata schema mismatch are common issues that can be encountered during the deployment process. Migration data could be tricky and depends on the source platform. Most of the open data platforms have implemented the harvesting feature that enables transfer of the data from one platform to another. In some cases, custom scripts development may be required in order to transfer the data.
 TET has been built on CKAN in version 2.6, and some features may not be compatible with its previous releases. Therefore, in some cases, CKAN version needs to be upgraded in order to maintain compatibility with developed extensions.
 Each organization have they own way of describing metadata associated with the data. TET defines a metadata schema that is compliant with the W3C recommendations for data on the web. Changes may be required in order to adopt the TET schema ideally. However, it is also possible to configure the TET schema in such a way, that it could be easily adopted with exiting metadata schema.
