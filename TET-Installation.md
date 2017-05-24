@@ -1,6 +1,6 @@
 # TET Installation
 ## Installation Requirements 
-TET is platform independent and can be deployed in a verity of environments. The preferred environment for TET is Ubuntu Linux 12.04 64bit which has been used for development, deployment and testing of the TET. TET user interface for CKAN requires CKAN instance to be installed on the same or on a remote machine. CKAN requires a machine with python, java virtual machine, apache solar and instance of Postgres or MySQL. Details related CKAN installation can be found on CKAN website. Apart from standard CKAN installation TET requires DataStore and some TET extension plugin to be installed on CKAN.
+TET is platform independent and can be deployed in a verity of environments. The preferred environment for TET is Ubuntu Linux 12.04 64bit which has been used for development, deployment and testing of the TET. TET user interface for CKAN requires CKAN instance to be installed on the same or on a remote machine. CKAN requires a machine with python, java virtual machine, apache solar and instance of Postgres or MySQL. Details related CKAN installation can be found on CKAN website. Apart from standard CKAN installation TET requires DataStore and some TET extension plugins to be installed on CKAN.
 
 ## Prerequisites
 
