@@ -6,16 +6,16 @@ TET implementation is platform independent and can be deployed in a verity of en
 
 *  CKAN instance with DataStore and DataStore API enabled 
 *  (Optional) SPOD instance 
-*  The following plugin should be installed and enabled on CKAN instance 
+*  The following plugins should be installed and enabled on the CKAN instance:
    1. [PivotTable plugin for CKAN](https://github.com/routetopa/ckanext-pivottable)
    2. [RTPA extension for CKAN ](https://github.com/routetopa/ckanext-routetopa)
    3. [RTPA stats API extension for CKAN](https://github.com/routetopa/ckanext-statsapi)
-* Optionally you can install the following CKAN plugins
-   1. [CKAN Open ID extension](https://github.com/routetopa/ckanext-openid)
-   2. [CKAN RTPA theme](https://github.com/routetopa/ckanext-rtpa_theme) 
+* Optionally you can install the following CKAN plugins:
+   1. [RTPA Open ID extension](https://github.com/routetopa/ckanext-openid)
+   2. [RTPA theme](https://github.com/routetopa/ckanext-rtpa_theme) 
 
 ## Installation 
-* Install TET user interface using instructions available on  https://github.com/routetopa/tet
+* Install TET user interface using instructions available on:  https://github.com/routetopa/tet
 * In tet/settings.py make sure that CKAN_URL and SPOD_URL points to appropriate CKAN and SPOD instances
 * Run the server: ``python manage.py runserver`` 
 
