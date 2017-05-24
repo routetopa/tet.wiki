@@ -7,7 +7,7 @@ TET is platform independent and can be deployed in a verity of environments. The
 *  CKAN instance with DataStore and DataStore API enabled 
 *  (Optional) SPOD instance 
 *  The following plugins should be installed and enabled on the CKAN instance:
-   1. [PivotTable plugin for CKAN](https://github.com/routetopa/ckanext-pivottable)
+   1. [RTPA PivotTable plugin for CKAN](https://github.com/routetopa/ckanext-pivottable)
    2. [RTPA extension for CKAN ](https://github.com/routetopa/ckanext-routetopa)
    3. [RTPA stats API extension for CKAN](https://github.com/routetopa/ckanext-statsapi)
 * Optionally you can install the following CKAN plugins:
